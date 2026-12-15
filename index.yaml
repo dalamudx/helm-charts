@@ -234,6 +234,28 @@ entries:
     version: 1.0.1
   n8n:
   - apiVersion: v2
+    appVersion: 3.6.4
+    created: "2026-12-15T10:41:55.155024834Z"
+    description: Helm chart for n8n - A workflow automation platform that gives technical
+      teams the flexibility of code with the speed of no-code.
+    digest: 40e6b7221d9ab82e714db624998ca25c977144d4374bf149453aefa912076bd6
+    home: https://n8n.io
+    icon: https://avatars1.githubusercontent.com/u/45487711?s=200&v=4
+    keywords:
+    - n8n
+    - Workflow Automation
+    - Automation
+    - low-code-plattform
+    kubeVersion: '>=1.23.0-0'
+    name: n8n
+    sources:
+    - https://github.com/n8n-io/n8n
+    - https://github.com/dalamudx/helm-charts
+    type: application
+    urls:
+    - https://github.com/dalamudx/helm-charts/releases/download/n8n-1.0.177/n8n-1.0.177.tgz
+    version: 1.0.177
+  - apiVersion: v2
     appVersion: 3.5.8
     created: "2026-12-14T20:41:50.380024192Z"
     description: Helm chart for n8n - A workflow automation platform that gives technical
@@ -4270,4 +4292,4 @@ entries:
     urls:
     - https://github.com/dalamudx/helm-charts/releases/download/vaultwarden-1.0.0/vaultwarden-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-14T20:41:50.618917262Z"
+generated: "2026-12-15T10:41:55.386843731Z"
